@@ -38,6 +38,7 @@ humedad.
 -	Transceptor.
 
 _**Póster**_
+
 ![PÓSTERAVIÓNMONITOREOAMBIENTAL_MONTOYA_CORTÉS_page-0001](https://github.com/user-attachments/assets/3cf4de30-3fa6-4aee-8765-3e1b0afa8660)
 
 
